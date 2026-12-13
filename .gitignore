@@ -1,0 +1,5 @@
+.DS_Store
+*.bak
+_source/
+readme.md
+.env
